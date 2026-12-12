@@ -1323,6 +1323,11 @@
   }
 
   .cm-plans b { color: var(--text); font-weight: 500; }
+  .cm-trial {
+    margin-top: 12px; padding: 10px 12px; border-radius: 8px;
+    background: rgba(0,180,216,.08); border: 1px solid rgba(0,180,216,.35);
+  }
+  .cm-trial b { color: var(--accent); }
 
   .cm-note {
     margin-top: 28px;
