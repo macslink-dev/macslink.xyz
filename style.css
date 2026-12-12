@@ -1410,6 +1410,9 @@
 .util a.dl{margin-left:2px;padding:7px 16px;border-radius:999px;color:#06121f;font-weight:700;
   background:linear-gradient(135deg,#00b4d8,#17a2a8);box-shadow:0 6px 16px rgba(0,180,216,.3)}
 .util a.dl:hover{color:#06121f;filter:brightness(1.08)}
+.util .dl.soon{margin-left:2px;padding:7px 16px;border-radius:999px;font-family:'Syne',sans-serif;font-size:.82rem;
+  font-weight:600;letter-spacing:.02em;color:#9fb2c6;background:rgba(100,116,139,.14);border:1px dashed rgba(159,178,198,.35);
+  cursor:default;user-select:none}
 @media(max-width:860px){.util{justify-content:center;gap:16px;flex-wrap:wrap}}
 .mast .ship{flex:0 0 auto;width:170px;height:104px}
 .mast .hub{flex:0 0 auto}
