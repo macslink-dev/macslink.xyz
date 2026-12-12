@@ -39,19 +39,19 @@
 
   <a class="hub" href="index.html" aria-label="MacsLink home"><img src="icons/icon_hub_512.png" alt="MacsLink"></a>
 
-  <div class="brand">
+  <a class="brand" href="index.html" aria-label="MacsLink home">
     <div class="wm">Macs<b>Link</b></div>
-    <div class="tag">Apps for deck officers · made at sea</div>
-  </div>
+    <div class="tag">Apps for deck officers · by a deck officer</div>
+  </a>
 
   <div class="spacer"></div>
 
   <div class="apps" role="navigation" aria-label="Apps">
-    <a href="cm.html"><img src="icons/icon_cm_512.png" alt=""><span>Container<br>Manager</span></a>
-    <a href="dg.html"><img src="icons/icon_dg_512.png" alt=""><span>DG</span></a>
-    <a href="ballast.html"><img src="icons/icon_ballast_512.png" alt=""><span>Ballast</span></a>
-    <a href="inspect.html"><img src="icons/icon_inspect_512.png" alt=""><span>Inspect</span></a>
-    <a href="slop.html"><img src="icons/icon_slop_512.png" alt=""><span>Slop<br>Chest</span></a>
+    <a href="cm.html"><picture><source srcset="icons/icon_cm_512.png" media="(prefers-reduced-motion: reduce)"><img src="icons/cm_anim.svg" alt=""></picture><span>Container<br>Manager</span></a>
+    <a href="dg.html"><picture><source srcset="icons/icon_dg_512.png" media="(prefers-reduced-motion: reduce)"><img src="icons/dg_anim.svg" alt=""></picture><span>DG</span></a>
+    <a href="ballast.html"><picture><source srcset="icons/icon_ballast_512.png" media="(prefers-reduced-motion: reduce)"><img src="icons/ballast_anim.svg" alt=""></picture><span>Ballast</span></a>
+    <a href="inspect.html"><picture><source srcset="icons/icon_inspect_512.png" media="(prefers-reduced-motion: reduce)"><img src="icons/inspect_anim.svg" alt=""></picture><span>Inspect</span></a>
+    <a href="slop.html"><picture><source srcset="icons/icon_slop_512.png" media="(prefers-reduced-motion: reduce)"><img src="icons/slop_anim.svg" alt=""></picture><span>Slop<br>Chest</span></a>
   </div>
 </header>
 <div class="util">
@@ -63,7 +63,7 @@
 
 <!-- MACSLINK CM (Android) -->
 <section id="cm" class="page-first">
-  <div class="section-tag">// New · Android</div>
+  <div class="section-tag">// Android · now on Google Play</div>
   <h2>MacsLink CM<br>Container Manager</h2>
   <p class="section-desc">
     Follow discharge and loading on your phone, bay by bay, straight from the BAPLIE plan — instead of printed bay plans and a pen.
@@ -72,13 +72,16 @@
   <div class="cm-wrap">
     <div>
       <ul class="cm-list">
-        <li><span><b>Graphic bay plan</b> from the arrival and departure BAPLIE (SMDG 3.1 and 2.2) — tap or swipe to mark containers discharged / loaded.</span></li>
-        <li><span><b>Restows</b> shown in both plans, marked with a circle, with from → to positions.</span></li>
+        <li><span><b>Graphic bay plan</b> from the arrival and departure BAPLIE (SMDG 3.1 and 2.2) — tap, drag or draw a rectangle to mark containers discharged / loaded; switch plans with one tap or a two-finger swipe.</span></li>
+        <li><span><b>Bay overview</b> of the whole vessel, filtered to bays with work left, open issues or lashing still to check; high cubes at their real height, flat-rack bundles as one unit.</span></li>
+        <li><span><b>Plan updates</b> during operations — markings are kept by position, DG and reefers that changed position are flagged until checked.</span></li>
+        <li><span><b>Extra and MISSING</b> containers on both plans, several at once, shown as issues in the overview and the reports.</span></li>
+        <li><span><b>Restows</b> from the MACS3 restow list, with previous and final position.</span></li>
         <li><span><b>DG checks</b> — container no., UN no., IMDG class, marine pollutant, limited quantity.</span></li>
-        <li><span><b>Reefers</b> — plug / unplug tracking and a reefer report with open issues.</span></li>
-        <li><span><b>Cranes &amp; time left</b> — cranes per bay, productivity, moves remaining and estimated finish.</span></li>
-        <li><span><b>Reports</b> — progress, watch handover, DG, reefers, lashing; share by e-mail or message.</span></li>
-        <li><span><b>Watch handover</b> between officers' phones and merging of markings (officer + AB).</span></li>
+        <li><span><b>Reefers</b> — plug / unplug tracking, “plug in all” per bay and a reefer report with open issues.</span></li>
+        <li><span><b>Cranes &amp; time left</b> — one card per crane, listed bow to stern; productivity over 12 h, moves remaining and estimated finish.</span></li>
+        <li><span><b>Reports</b> — progress, watch, cranes, DG, reefers, lashing; share by e-mail or message.</span></li>
+        <li><span><b>Watch handover</b> between officers' phones (the newest BAPLIE is kept, a wrong phone clock is corrected) and merging of markings (officer + AB).</span></li>
         <li><span><b>Offline</b> — everything stays on the phone; no account, no server, no ads.</span></li>
       </ul>
 
@@ -93,12 +96,13 @@
 
     <div class="cm-card">
       <div class="price-tag">GOOGLE PLAY</div>
-      <!-- QR: când e publicată, pune imaginea cm-qr.png în repository și înlocuiește textul cu:
-           <img src="cm-qr.png" alt="QR code – MacsLink CM on Google Play"> -->
-      <div class="cm-qr">QR code<br>coming soon</div>
-      <!-- Link Play: când e publicată, schimbă href în
-           https://play.google.com/store/apps/details?id=xyz.macslink.macslink_cm  și adaugă clasa "live" -->
-      <a class="btn-store" href="cm.html">Coming soon on Google Play</a>
+      <a class="cm-qr live" href="https://play.google.com/store/apps/details?id=xyz.macslink.macslink_cm" target="_blank" rel="noopener">
+        <img src="cm-qr.svg" alt="QR code – MacsLink CM on Google Play" width="180" height="180">
+      </a>
+      <div class="cm-scan">Scan with your phone camera</div>
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=xyz.macslink.macslink_cm&amp;pcampaignid=web_cm" target="_blank" rel="noopener">
+        <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="240" height="93">
+      </a>
 
       <div class="cm-plans">
         <b>Free</b> — bay plans (overview and single bay), “deck / hold done”, lashing OK.<br>
@@ -119,7 +123,7 @@
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">Macs<span>Link</span></div>
-  <p>© 2026 MacsLink — apps for deck officers · made at sea · all rights reserved</p>
+  <p>© 2026 MacsLink — apps for deck officers · by a deck officer · all rights reserved</p>
   <p>
     <a href="pricing.html" style="color:var(--muted);text-decoration:none">Pricing</a> &nbsp;·&nbsp;
     <a href="terms.html" style="color:var(--muted);text-decoration:none">Terms</a> &nbsp;·&nbsp;
