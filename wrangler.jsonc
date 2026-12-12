@@ -1,0 +1,12 @@
+// Cloudflare Workers (static assets) – site-ul macslink.eu
+// Se publică automat la fiecare push pe branch-ul direct-download.
+{
+  "name": "hidden-shadow-56da",
+  "compatibility_date": "2026-11-27",
+  "assets": { "directory": "./" },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "macslink.eu", "custom_domain": true },
+    { "pattern": "www.macslink.eu", "custom_domain": true }
+  ]
+}
