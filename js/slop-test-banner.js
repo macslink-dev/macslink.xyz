@@ -1,4 +1,4 @@
-// Banner „Slop Chest pentru Android – test înainte de lansare” (pagina principală).
+// Banner „Bonded Store pentru Android – test înainte de lansare” (pagina principală).
 // Se poate închide (ține minte în browser). Când aplicația e pe Google Play, scoate <script src="js/slop-test-banner.js"> din index.html.
 (function () {
   var KEY = 'mlSlopTestClosed';
@@ -6,11 +6,11 @@
   var b = document.createElement('div');
   b.className = 'launch-banner lb-slop';
   b.setAttribute('role', 'region');
-  b.setAttribute('aria-label', 'MacsLink Slop Chest Android test');
+  b.setAttribute('aria-label', 'MacsLink Bonded Store Android test');
   b.innerHTML =
     '<span class="lb-icon" aria-hidden="true">🧪</span>' +
-    '<span class="lb-text"><b>MacsLink Slop Chest for Android – testers wanted!</b> ' +
-    'Try it on board before the official launch. <span class="lb-free">Free app – no subscription.</span></span>' +
+    '<span class="lb-text"><b>MacsLink Bonded Store for Android – testers wanted!</b> ' +
+    'Try it on board before launch. <span class="lb-free">Free app – no subscription.</span></span>' +
     '<span class="lb-actions">' +
     '<a class="lb-more" href="slop.html">See what it does</a>' +
     '<a class="lb-play" href="slop.html#test">Request test access</a>' +
