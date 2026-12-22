@@ -76,6 +76,31 @@
     Keep the ship's store without the bond-book headache: stock in, sales out, every crew member's balance, and a clean statement at the end of the month. Simple, offline, and built for how the slop chest actually runs.
   </p>
 
+  <!-- Test Android înainte de lansarea pe Google Play (scoate secțiunea după lansare) -->
+  <div class="test-cta" id="test">
+    <span class="tc-badge">ANDROID · OPEN TEST</span>
+    <div class="tc-kicker">// Before the official launch</div>
+    <h2>Test MacsLink Slop Chest on your phone</h2>
+    <p class="tc-lead">The Android app is ready for testing on board: live stock and prices, crew accounts, the company Excel, and the <b>Bonded Store</b> – the crew order from their own phones on the ship Wi-Fi, no internet needed. Join the test group and get it from Google Play before everyone else, free during the test.</p>
+    <div class="tc-grid">
+      <ol>
+        <li><b>Send the request</b> with the Google account (Gmail) you use on Google Play.</li>
+        <li>We add you to the test group and send you the <b>Google Play test link</b>.</li>
+        <li>Open the link on the phone, tap <b>Become a tester</b>, then install from Google Play – updates come by themselves.</li>
+        <li>Tell us what works and what your bond book still needs.</li>
+      </ol>
+      <form id="testForm" novalidate>
+        <label>Google account (Gmail) used on Google Play *<input type="email" id="tfMail" required placeholder="name@gmail.com" autocomplete="email"></label>
+        <label>Your name *<input type="text" id="tfName" required autocomplete="name"></label>
+        <label>Rank / role<input type="text" id="tfRank" placeholder="e.g. Chief Officer, Master, Purser"></label>
+        <label>Vessel / company<input type="text" id="tfShip" placeholder="optional"></label>
+        <label>Phone<input type="text" id="tfPhone" placeholder="e.g. Samsung A54, Android 14"></label>
+        <button class="tc-btn" type="submit">Request test access →</button>
+        <p class="tc-note">Opens your e-mail app with the request to <a href="mailto:contact@macslink.eu">contact@macslink.eu</a> – just press Send. We use the address only to add you to the test on Google Play.</p>
+      </form>
+    </div>
+  </div>
+
   <div class="features-grid">
     <div class="feature-card">
       <div class="feature-icon">📦</div>
@@ -111,7 +136,7 @@
 
   <div class="suite-note" style="margin-top:36px">
     <span class="ico">🚧</span>
-    <p><b>Coming soon.</b> MacsLink Slop Chest is in development. Want it for your vessel or fleet? <a href="contact.html" style="color:var(--accent);text-decoration:none">Tell us what your bond book needs.</a></p>
+    <p><b>Android test open · Windows coming soon.</b> The Android app is in testing before the official launch on Google Play – <a href="#test" style="color:var(--accent);text-decoration:none">join the test</a>. Want it for your vessel or fleet? <a href="contact.html" style="color:var(--accent);text-decoration:none">Tell us what your bond book needs.</a></p>
   </div>
 </section>
 <!-- FOOTER -->
@@ -128,5 +153,21 @@
 
 <script src="js/masthead.js" defer></script>
 <script src="js/launch-banner.js" defer></script>
+<script>
+// cererea de test: deschide e-mailul cu datele completate (fără server)
+(function () {
+  var f = document.getElementById('testForm'); if (!f) return;
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (id) { return document.getElementById(id).value.trim(); };
+    var mail = v('tfMail'), name = v('tfName');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)) { document.getElementById('tfMail').focus(); alert('Please write the Google account (e-mail) you use on Google Play.'); return; }
+    if (!name) { document.getElementById('tfName').focus(); alert('Please write your name.'); return; }
+    var body = 'Please add me to the MacsLink Slop Chest Android test.\n\n' +
+      'Google account: ' + mail + '\nName: ' + name + '\nRank / role: ' + v('tfRank') + '\nVessel / company: ' + v('tfShip') + '\nPhone: ' + v('tfPhone') + '\n';
+    location.href = 'mailto:contact@macslink.eu?subject=' + encodeURIComponent('Slop Chest – Android test request') + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
 </body>
 </html>

@@ -1489,3 +1489,34 @@
 @keyframes lbPop{0%,100%{transform:rotate(0) scale(1)}10%{transform:rotate(-12deg) scale(1.15)}20%{transform:rotate(10deg) scale(1.1)}30%{transform:rotate(0) scale(1)}}
 @media (prefers-reduced-motion:reduce){.launch-banner,.launch-banner .lb-icon{animation:none}}
 @media(max-width:860px){.launch-banner{font-size:.88rem;text-align:center}}
+
+/* Banner test Android MacsLink Slop Chest (js/slop-test-banner.js, până la lansarea pe Google Play) */
+.launch-banner.lb-slop{background:linear-gradient(90deg,#1c0f33,#2e1650 40%,#3d1d66 70%,#1c0f33);background-size:200% 100%;border-bottom-color:rgba(160,110,230,.5)}
+.launch-banner.lb-slop .lb-free{color:#d8b4fe}
+.launch-banner.lb-slop .lb-play{color:#fff;background:linear-gradient(135deg,#7b3fbf,#c026d3);box-shadow:0 4px 14px rgba(123,63,191,.45)}
+.launch-banner.lb-slop .lb-more{color:#e9d5ff;border-color:rgba(192,132,252,.55)}
+
+/* Pagina Slop Chest: înscriere în testul Android */
+.test-cta{margin:34px 0 8px;position:relative;overflow:hidden;border-radius:18px;padding:clamp(22px,4vw,38px);
+  background:radial-gradient(120% 140% at 0% 0%,rgba(192,38,211,.22),transparent 55%),linear-gradient(135deg,#1d1035,#2b1650 55%,#1a1030);
+  border:1px solid rgba(160,110,230,.45);box-shadow:0 18px 50px rgba(80,30,140,.35)}
+.test-cta .tc-kicker{font-family:'DM Mono',monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#d8b4fe}
+.test-cta h2{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.1;margin:8px 0 10px;color:#fff}
+.test-cta .tc-lead{color:#e4dcf3;max-width:760px;line-height:1.6;font-size:1.02rem}
+.test-cta .tc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:22px}
+.test-cta ol{margin:0;padding-left:1.2em;color:#e4dcf3;line-height:1.7}
+.test-cta ol b{color:#fff}
+.test-cta form{display:grid;gap:10px}
+.test-cta label{display:grid;gap:4px;font-size:.84rem;color:#cdbfe6}
+.test-cta input,.test-cta select{font:inherit;font-size:.95rem;padding:10px 12px;border-radius:10px;border:1px solid rgba(192,132,252,.4);background:rgba(10,6,20,.55);color:#fff}
+.test-cta input:focus,.test-cta select:focus{outline:2px solid #c084fc;outline-offset:1px}
+.test-cta .tc-btn{margin-top:4px;font-family:'Syne',sans-serif;font-weight:700;font-size:.95rem;border:0;border-radius:999px;padding:12px 20px;cursor:pointer;
+  color:#fff;background:linear-gradient(135deg,#7b3fbf,#c026d3);box-shadow:0 8px 22px rgba(123,63,191,.45)}
+.test-cta .tc-btn:hover{filter:brightness(1.1)}
+.test-cta .tc-note{font-size:.8rem;color:#b9a9d6;line-height:1.5}
+.test-cta .tc-note a{color:#e9d5ff}
+.test-cta .tc-badge{position:absolute;right:18px;top:18px;font-family:'DM Mono',monospace;font-size:.72rem;color:#1d1035;background:#d8b4fe;border-radius:999px;padding:4px 10px;font-weight:700}
+@media(max-width:860px){.test-cta .tc-grid{grid-template-columns:1fr}.test-cta .tc-badge{position:static;display:inline-block;margin-bottom:10px}}
+.app-badge.test{color:#fff;background:linear-gradient(135deg,#7b3fbf,#c026d3)}
+.test-cta{scroll-margin-top:24px}
+@media(max-width:860px){.test-cta{scroll-margin-top:190px}}
