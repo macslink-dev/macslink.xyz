@@ -10,7 +10,7 @@
   b.innerHTML =
     '<span class="lb-icon" aria-hidden="true">🧪</span>' +
     '<span class="lb-text"><b>MacsLink Slop Chest for Android – testers wanted!</b> ' +
-    'Try it on board before the official launch. <span class="lb-free">Free during the test.</span></span>' +
+    'Try it on board before the official launch.</span>' +
     '<span class="lb-actions">' +
     '<a class="lb-more" href="slop.html">See what it does</a>' +
     '<a class="lb-play" href="slop.html#test">Request test access</a>' +
